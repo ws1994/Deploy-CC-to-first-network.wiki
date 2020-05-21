@@ -1,4 +1,4 @@
-[refer](https://hyperledger-fabric.readthedocs.io/en/release-2.0/private_data_tutorial.html?highlight=private%20data)
+[refer link](https://hyperledger-fabric.readthedocs.io/en/release-2.0/private_data_tutorial.html?highlight=private%20data)
 
 # explicit policy setting true
 
