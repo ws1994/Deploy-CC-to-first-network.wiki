@@ -1,2 +1,2 @@
 start all docker:
-`docker start $(docker ps -a | awk '{ print }' | tail -n +2)`
+`docker start $(docker ps -a | awk '{ print $1}' | tail -n +2)`
